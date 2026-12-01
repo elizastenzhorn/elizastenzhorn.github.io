@@ -1,0 +1,18 @@
+# Theme metadata
+name = "own2"
+
+# Is theme light or dark?
+light = true
+
+# Primary
+primary = "#003056" # color of marked text, e.g. links
+
+# Menu
+menu_primary = "#003056" # color of menu bar
+menu_text = "#FFFFFF" # text of menu
+menu_text_active = "#ABB8CA" # color of active tab in menu
+menu_title = "#FFFFFF"
+
+# Home sections
+home_section_odd = "#EFF1F5" # background color of odd sections
+home_section_even = "#FFFFFF" # background color of even sections

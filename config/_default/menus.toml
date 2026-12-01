@@ -1,0 +1,31 @@
+# Menüleiste oben. "weight" bestimmt die Reihenfolge.
+# Sobald dein CV als static/files/cv.pdf liegt, die vier Zeilen unten wieder aktivieren (# entfernen).
+#[[main]]
+#  name = "CV"
+#  url = "files/cv.pdf"
+#  weight = 10
+
+[[main]]
+  name = "Publications"
+  url = "#publications"
+  weight = 13
+
+[[main]]
+  name = "Working Papers"
+  url = "#workingpapers"
+  weight = 15
+
+#[[main]]
+#  name = "Work in Progress"
+#  url = "#workinprogress"
+#  weight = 20
+
+[[main]]
+  name = "Policy Work"
+  url = "#otherwork"
+  weight = 25
+
+[[main]]
+  name = "Contact"
+  url = "#contact"
+  weight = 50
