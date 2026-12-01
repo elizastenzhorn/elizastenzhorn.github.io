@@ -18,11 +18,6 @@ organizations:
 # Kurzbio
 bio: Postdoctoral researcher at ZEW Mannheim, Research Unit Digital Economy.
 
-# Forschungsinteressen (werden neben dem Foto angezeigt) – BITTE PRÜFEN
-interests:
-- Digital Economy
-- Online Labor Markets
-- Entrepreneurial Finance & Crowdfunding
 
 # Ausbildung – BITTE ERGÄNZEN (# entfernen und ausfüllen)
 #education:
@@ -59,8 +54,4 @@ user_groups:
 - Researchers
 ---
 
-I am a postdoctoral researcher in the Research Unit <a href="https://www.zew.de/en/research-at-zew/digital-economy">Digital Economy</a> at <a href="https://www.zew.de/en/">ZEW – Leibniz Centre for European Economic Research</a> in Mannheim, which I joined in January 2024. I am also a member and co-organizer of the Mannheim Centre for Competition and Innovation (MaCCI).
-
-My research focuses on digital platforms, online labor markets, and entrepreneurial finance.
-
-My dissertation at the University of Bremen was awarded the Segnitz Prize 2024 for the best PhD thesis in economics.
+I am a Post-Doctoral Researcher at the ZEW in Mannheim. My primary research fields are industrial organization and competition policy.
